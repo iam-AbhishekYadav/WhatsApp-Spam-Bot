@@ -109,14 +109,58 @@ const chatId = config.target.number;
 ## # Scheduling System
 
 - The bot auto-calculates:
-- - If scheduled time is yet to come today → run today
-- - If scheduled time already passed → schedule for next day
+  - If scheduled time is yet to come today → run today
+  - If scheduled time already passed → schedule for next day
+
+#### Example :
+``` js
+hour: 0,
+minute: 0
+```
+
+## # Spam Messaging Logic
+
+Bot sends messages like:
+
+``` python-repl
+Happy Birthday! 🎂🎉 (1)
+Happy Birthday! 🎂🎉 (2)
+...
+```
+
+- Based On :
+  - durationMinutes
+  - intervalSeconds
+
+#### Example :
+
+``` java
+5 minutes at 2 seconds interval = 150 messages approx.
+```
+
+## # Manual Commands
+
+| Command     | Action                       |
+| ----------- | ---------------------------- |
+| `!test-now` | Immediate spam test          |
+| `!status`   | Show bot schedule and status |
+| `!schedule` | Show schedule in console     |
+| `!id`       | Returns group ID             |
+| `!stop`     | Stops the bot                |
 
 
+## # Logs & Output
 
+You will see:
 
+``` yaml
+🤖 Initializing WhatsApp Bot...
+📱 QR Code scan karo:
+🔐 Authenticated successfully!
+⏰ Message scheduled for: 21/11/2025, 00:06
+⏳ Time remaining: 18h 40m
 
-
+```
 
 
 
